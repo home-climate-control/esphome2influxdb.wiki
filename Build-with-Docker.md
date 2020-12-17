@@ -1,0 +1,1 @@
+Run `sudo docker build -t esphome2influxdb .`, this will create the `esphome2influxdb` Docker image.
