@@ -7,7 +7,11 @@
 1. Configure your tags (examples coming)
 1. PROFIT!!!
 
-## Limitations
+## Current Limitations
 
 * Currently works only with [ESPHome Sensor](https://esphome.io/components/sensor/index.html) components, more to come.
 * The project's just been open sourced, documentation is coming, keep checking this wiki for updates.
+
+## Further Down the Rabbit Hole
+
+[Home Climate Control Project](https://github.com/home-climate-control/dz)
