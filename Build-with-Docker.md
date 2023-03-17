@@ -8,7 +8,6 @@ To make it do something meaningful, either create DNS records for these hosts an
 docker run \
     --name esphome2influxdb-defaultconf \
     --rm -it \
-    --restart=unless-stopped \
     -e TZ=${your-time-zone} \
     --dns ${your-dns-server-host} \
     --dns-search ${your-search-domain} \
