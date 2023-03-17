@@ -1,3 +1,7 @@
+## Before you start
+
+Keep in mind: this configuration will just start capturing data, you need to configure [[Tagging]] to make it meaningful.
+
 ## Running as a script
 
 This will get you going:
