@@ -21,3 +21,5 @@ targets:
   - host: ${influxdb-ip-or-hostname}
 ```
 [[download source](https://github.com/home-climate-control/esphome2influxdb/blob/master/src/main/resources/esphome2influxdb-docker.yaml)]
+
+Read more: [[Build with Docker]]
