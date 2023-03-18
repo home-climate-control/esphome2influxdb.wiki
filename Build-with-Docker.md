@@ -1,3 +1,7 @@
+## Pull
+
+Run `docker pull climategadgets/esphome2influxdb` and then proceed to [configuration section](#configure-and-run) below - don't forget to adjust the image name to `climategadgets/esphome2influxdb`.
+
 ## Build
 
 ### With Jib
