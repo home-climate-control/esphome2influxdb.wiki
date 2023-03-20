@@ -144,3 +144,22 @@ You heed four sensors to keep an eye on a HVAC unit: air temperature on return a
       measurement: gas resistance
       measurementUnit: Ω
 ```
+
+### CO2 sensor
+```
+  - type: sensor
+    topicPrefix: /esphome/26EFE2
+    source: scd40-0-co2
+    tags:
+      location: Workshop
+      zone: Back Wall
+      building: workshop
+      protocol: I2C
+      hardware: SCD40
+      type: indoor
+      medium: air
+      measurement: "carbon dioxide"
+      measurementUnit: ppm
+      busDeviceCount: 1
+      macOUI: 40F520
+```
