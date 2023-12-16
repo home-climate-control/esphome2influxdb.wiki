@@ -1,17 +1,15 @@
 # ESPHome to InfluxDB Gateway
 
-1. `apt install mosquitto` or your favorite MQTT broker
-1. Configure [ESPHome MQTT Client Component](https://esphome.io/components/mqtt.html) on your ESPHome devices
-1. [Install InfluxDB](https://docs.influxdata.com/influxdb/v1.8/introduction/install/)
-1. Build and run `esphome2influxdb` ([Gradle](Build-with-Gradle) or [Docker](Build-with-Docker))
-1. [Configure your tags](./Tagging)
-1. PROFIT!!!
+To prevent bit rot, the project documentation resides in the versioned code, at `./docs/`. There are four branches of interest:
 
-## Current Limitations
+* [master](https://github.com/home-climate-control/esphome2influxdb/tree/master/docs/index.md) - stable Java
+* [dev](https://github.com/home-climate-control/esphome2influxdb/tree/dev/docs/index.md) - development Java
+* [kotlin](https://github.com/home-climate-control/esphome2influxdb/tree/kotlind/ocs/index.md) - stable Kotlin
+* [kotlin-dev](https://github.com/home-climate-control/esphome2influxdb/tree/kotlin-dev/docs/index.md) - development Kotlin
 
-* Currently works only with [ESPHome Sensor](https://esphome.io/components/sensor/index.html) components, more to come.
-* The project's just been open sourced, documentation is coming, keep checking this wiki for updates.
+Unless/until further announcements, there will be two [release trains](https://github.com/home-climate-control/esphome2influxdb/releases):
 
-## Further Down the Rabbit Hole
+* Java code will have the odd major [semver](https://semver.org/) version;
+* Kotlin code will have the even major version.
 
-[Home Climate Control Project](https://github.com/home-climate-control/dz)
+At the moment of writing, Java is very stable, Kotlin is still in active development.
